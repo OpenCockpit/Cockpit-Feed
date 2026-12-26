@@ -1,0 +1,269 @@
+Description: BaseSetup
+Maintainer: xcentaurix
+Package: enigma2-plugin-extensions-basesetup
+Architecture: all
+Depends: samba
+Version: 1.0.2
+Filename: enigma2-plugin-extensions-basesetup_1.0.2_all.ipk
+Size: 205826
+MD5Sum: b87a94028a4dcecfa1559629a1e93301
+
+Description: E2BridgeCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-extensions-e2bridgecockpit
+Architecture: all
+Depends: python3-yt-dlp, enigma2-plugin-systemplugins-jobcockpit
+Version: 0.0.2
+Filename: enigma2-plugin-extensions-e2bridgecockpit_0.0.2_all.ipk
+Size: 24644
+MD5Sum: 08d7a620ddf25884af4f0ef7ab57737d
+
+Description: MediaCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-extensions-mediacockpit
+Architecture: all
+Depends: python3-pillow, ffmpeg, enigma2-plugin-systemplugins-mountcockpit, enigma2-plugin-skincomponents-componentscockpit, enigma2-plugin-systemplugins-cachecockpit, enigma2-plugin-systemplugins-fontscockpit, enigma2-plugin-systemplugins-picanicockpit
+Version: 1.0.5
+Filename: enigma2-plugin-extensions-mediacockpit_1.0.5_all.ipk
+Size: 145494
+MD5Sum: 0ab3605c845a30bec1d855598bc630a7
+
+Description: MediathekCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-extensions-mediathekcockpit
+Architecture: all
+Depends: enigma2-plugin-systemplugins-cachecockpit, enigma2-plugin-systemplugins-jobcockpit, enigma2-plugin-skincomponents-componentscockpit, enigma2-plugin-systemplugins-fontscockpit
+Version: 1.1.5
+Filename: enigma2-plugin-extensions-mediathekcockpit_1.1.5_all.ipk
+Size: 261632
+MD5Sum: 671033d6de419b5fc7b44bac035160e7
+
+Description: MovieCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-extensions-moviecockpit
+Architecture: all
+Depends: python3-requests, enigma2-plugin-skincomponents-componentscockpit, enigma2-plugin-systemplugins-mountcockpit, enigma2-plugin-systemplugins-cachecockpit, enigma2-plugin-systemplugins-jobcockpit, enigma2-plugin-systemplugins-covercockpit, enigma2-plugin-systemplugins-fontscockpit
+Version: 1.0.5
+Filename: enigma2-plugin-extensions-moviecockpit_1.0.5_all.ipk
+Size: 273712
+MD5Sum: 2ae62e46b40fb57d0617cb3679c2a22f
+
+Description: PiconCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-extensions-piconcockpit
+Architecture: all
+Depends: enigma2-plugin-systemplugins-fontscockpit
+Version: 1.0.4
+Filename: enigma2-plugin-extensions-piconcockpit_1.0.4_all.ipk
+Size: 54120
+MD5Sum: 5ecb198989e8448a6537e2d85948a7e9
+
+Package: enigma2-plugin-extensions-plutotvcockpit
+Plugin: PlutoTVCockpit
+Description: PlutoTVCockpit plugin for enigma2
+Maintainer: xcentaurix
+Architecture: all
+Depends: enigma2-plugin-systemplugins-streamproxycockpit, enigma2-plugin-extensions-epgimport, enigma2-plugin-skincomponents-componentscockpit, enigma2-plugin-systemplugins-jobcockpit, enigma2-plugin-systemplugins-fontscockpit
+Version: 1.0.5
+Filename: enigma2-plugin-extensions-plutotvcockpit_1.0.5_all.ipk
+Size: 400518
+MD5Sum: 80094755991cd8c61977f0ee07394588
+
+Description: RakutenTVCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-extensions-rakutentvcockpit
+Architecture: all
+Depends: enigma2-plugin-systemplugins-streamproxycockpit, enigma2-plugin-extensions-epgimport, enigma2-plugin-skincomponents-componentscockpit, enigma2-plugin-systemplugins-jobcockpit, enigma2-plugin-systemplugins-fontscockpit
+Version: 1.0.5
+Filename: enigma2-plugin-extensions-rakutentvcockpit_1.0.5_all.ipk
+Size: 291474
+MD5Sum: c3848299825cd82faa172c6160173431
+
+Description: RegressionCockpit - lets the regression test runner see the screens and open plugins
+Maintainer: xcentaurix
+Package: enigma2-plugin-extensions-regressioncockpit
+Architecture: all
+Depends: enigma2-plugin-extensions-openwebif
+Version: 0.0.6
+Filename: enigma2-plugin-extensions-regressioncockpit_0.0.6_all.ipk
+Size: 20520
+MD5Sum: ce3db9205768ba543c372fd9be293159
+
+Description: SamsungTVCockpit
+Package: enigma2-plugin-extensions-samsungtvcockpit
+Maintainer: xcentaurix
+Architecture: all
+Depends: enigma2-plugin-systemplugins-streamproxycockpit, enigma2-plugin-extensions-epgimport, enigma2-plugin-skincomponents-componentscockpit, enigma2-plugin-systemplugins-jobcockpit, enigma2-plugin-systemplugins-fontscockpit
+Version: 1.29.13
+Filename: enigma2-plugin-extensions-samsungtvcockpit_1.29.13_all.ipk
+Size: 372326
+MD5Sum: bc805a6c7979e39282b02a0ccea83cf7
+
+Description: TestCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-extensions-testcockpit
+Architecture: all
+Depends: enigma2-plugin-systemplugins-cachecockpit, enigma2-plugin-systemplugins-mountcockpit, enigma2-plugin-systemplugins-covercockpit, enigma2-plugin-systemplugins-fontscockpit
+Version: 1.0.4
+Filename: enigma2-plugin-extensions-testcockpit_1.0.4_all.ipk
+Size: 76060
+MD5Sum: 881148ee37dce1ba989da989dad67932
+
+Description: TimeshiftCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-extensions-timeshiftcockpit
+Architecture: all
+Conflicts: enigma2-plugin-extensions-permanenttimeshift
+Depends: enigma2-plugin-systemplugins-powercockpit, enigma2-plugin-skincomponents-componentscockpit, enigma2-plugin-systemplugins-covercockpit, enigma2-plugin-systemplugins-jobcockpit, enigma2-plugin-systemplugins-fontscockpit
+Version: 1.0.5
+Filename: enigma2-plugin-extensions-timeshiftcockpit_1.0.5_all.ipk
+Size: 84032
+MD5Sum: 3eca6cb639a2dc7e0e470be160b84caf
+
+Description: TMDBCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-extensions-tmdbcockpit
+Architecture: all
+Depends: python3-requests, python3-yt-dlp, enigma2-plugin-systemplugins-fontscockpit, enigma2-plugin-skincomponents-componentscockpit
+Version: 1.18.11
+Filename: enigma2-plugin-extensions-tmdbcockpit_1.18.11_all.ipk
+Size: 150438
+MD5Sum: 31fa299b665f45cb6f39446fea2f4ebb
+
+Description: TVMagazineCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-extensions-tvmagazinecockpit
+Architecture: all
+Depends: enigma2-plugin-skincomponents-componentscockpit, enigma2-plugin-systemplugins-covercockpit, enigma2-plugin-systemplugins-fontscockpit
+Version: 1.0.4
+Filename: enigma2-plugin-extensions-tvmagazinecockpit_1.0.4_all.ipk
+Size: 81736
+MD5Sum: 75dabdfa9d09926f2decdb88d0a7a409
+
+Description: ComponentsCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-skincomponents-componentscockpit
+Architecture: all
+Version: 1.0.3
+Filename: enigma2-plugin-skincomponents-componentscockpit_1.0.3_all.ipk
+Size: 296310
+MD5Sum: fc1abca0943fc98e07784f408994f1e8
+
+Description: CinemaSkinCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-skins-cinemaskincockpit
+Architecture: all
+Depends: enigma2-plugin-skincomponents-componentscockpit
+Version: 1.0.1
+Filename: enigma2-plugin-skins-cinemaskincockpit_1.0.1_all.ipk
+Size: 4713274
+MD5Sum: b05aa822be512119bb327de4dbdc22c1
+
+Description: DisplaySkinCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-skins-displayskincockpit
+Architecture: all
+Depends: enigma2-plugin-skincomponents-componentscockpit
+Version: 1.0.4
+Filename: enigma2-plugin-skins-displayskincockpit_1.0.4_all.ipk
+Size: 20562
+MD5Sum: 654751cc12208e00aa69e766322e8c6a
+
+Description: DisplaySkinCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-skins-displayskincockpit
+Architecture: all
+Depends: enigma2-plugin-skincomponents-componentscockpit
+Version: 0.16.5
+Filename: enigma2-plugin-skins-displayskindefault_0.0.1_all.ipk
+Size: 19998
+MD5Sum: d28251034e0714eafaba5c9c533aeb84
+
+Description: MaterialSkinCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-skins-materialskincockpit
+Architecture: all
+Depends: enigma2-plugin-skincomponents-componentscockpit
+Version: 1.0.9
+Filename: enigma2-plugin-skins-materialskincockpit_1.0.9_all.ipk
+Size: 4812950
+MD5Sum: 6759c2ba0304b2c175f9da5df2b59695
+
+Description: CacheCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-systemplugins-cachecockpit
+Architecture: all
+Depends: python3-sqlite3, python3-requests, enigma2-plugin-systemplugins-mountcockpit, enigma2-plugin-systemplugins-jobcockpit
+Version: 1.0.3
+Filename: enigma2-plugin-systemplugins-cachecockpit_1.0.3_all.ipk
+Size: 90140
+MD5Sum: 40353aa178bc2b91482735fb070b4e09
+
+Description: CoverCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-systemplugins-covercockpit
+Architecture: all
+Version: 1.0.2
+Filename: enigma2-plugin-systemplugins-covercockpit_1.0.2_all.ipk
+Size: 31272
+MD5Sum: 89ce8f7d3621bb76c5b736c3a4913e2c
+
+Description: FontsCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-systemplugins-fontscockpit
+Architecture: all
+Version: 1.0.2
+Filename: enigma2-plugin-systemplugins-fontscockpit_1.0.2_all.ipk
+Size: 205096
+MD5Sum: 1537e4f4d76e2a286f781ef7a795828f
+
+Description: JobCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-systemplugins-jobcockpit
+Architecture: all
+Depends: enigma2-plugin-systemplugins-fontscockpit
+Version: 1.0.4
+Filename: enigma2-plugin-systemplugins-jobcockpit_1.0.4_all.ipk
+Size: 50024
+MD5Sum: a8a1044b49ce75afd7f82a049899bd9c
+
+Description: MountCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-systemplugins-mountcockpit
+Architecture: all
+Version: 1.0.2
+Filename: enigma2-plugin-systemplugins-mountcockpit_1.0.2_all.ipk
+Size: 23998
+MD5Sum: 71fd431ddbeb0dade71f31f8dee75a65
+
+Description: PowerCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-systemplugins-powercockpit
+Architecture: all
+Depends: enigma2-plugin-systemplugins-jobcockpit
+Conflicts: enigma2-plugin-systemplugins-safepoweroff
+Replaces: enigma2-plugin-systemplugins-safepoweroff
+Version: 1.0.2
+Filename: enigma2-plugin-systemplugins-powercockpit_1.0.2_all.ipk
+Size: 25804
+MD5Sum: bbf7f55ca29d64c65a267cb7f94d30c3
+
+Description: StreamProxyCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-systemplugins-streamproxycockpit
+Architecture: all
+Depends: python3-pycryptodome
+Version: 1.0.6
+Filename: enigma2-plugin-systemplugins-streamproxycockpit_1.0.6_all.ipk
+Size: 150986
+MD5Sum: 680cf723bc05420a9546eb0e65116306
+
+Description: UbuntuCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-systemplugins-ubuntucockpit
+Architecture: all
+Version: 25.12.10
+Filename: enigma2-plugin-systemplugins-ubuntucockpit_25.12.10_all.ipk
+Size: 21336
+MD5Sum: 04999dd0714121a423c6133e10278361
+
